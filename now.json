@@ -1,0 +1,19 @@
+{
+  "music": {
+    "title": "Cat's Eye",
+    "artist": "Lumasi",
+    "service": "Apple Music",
+    "status": "paused",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/bc/27/1abc2759-4f98-207f-d19d-102c04a286d8/612891277135.jpg/600x600bb.jpg",
+    "url": "https://music.apple.com/us/song/cats-eye/6818628008"
+  },
+  "game": {
+    "name": "PlateUp!",
+    "platform": "Steam",
+    "detail": "40 hrs on record \u00b7 last played Dec 20",
+    "artwork": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599600/capsule_616x353.jpg",
+    "url": "https://steamcommunity.com/app/1599600"
+  },
+  "xbox": null,
+  "updated": "2026-12-20T17:53:00-05:00"
+}
