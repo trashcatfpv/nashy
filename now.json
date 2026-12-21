@@ -1,11 +1,11 @@
 {
   "music": {
-    "title": "Cat's Eye",
-    "artist": "Lumasi",
+    "title": "DON'T BELIEVE IT (GRiZ Remix)",
+    "artist": "John Summit & Absolutely",
     "service": "Apple Music",
     "status": "paused",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/bc/27/1abc2759-4f98-207f-d19d-102c04a286d8/612891277135.jpg/600x600bb.jpg",
-    "url": "https://music.apple.com/us/song/cats-eye/6818628008"
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/90/e6/0890e695-e134-7c4c-ce44-12104cb61253/17121.jpg/600x600bb.jpg",
+    "url": "https://music.apple.com/us/album/dont-believe-it-griz-remix/6817403737"
   },
   "game": {
     "name": "PlateUp!",
@@ -14,6 +14,12 @@
     "artwork": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1599600/capsule_616x353.jpg",
     "url": "https://steamcommunity.com/app/1599600"
   },
-  "xbox": null,
-  "updated": "2026-12-20T17:53:00-05:00"
+  "xbox": {
+    "name": "Grand Theft Auto VI",
+    "platform": "Xbox",
+    "detail": "110G \u00b7 last played Dec 20",
+    "artwork": "https://store-images.s-microsoft.com/image/apps.10572.13714795037479433.563e5346-29e4-492a-a767-4bdeeb012f4d.9f55138a-ed59-46cc-89ad-752f07cc4613",
+    "url": "https://www.xbox.com/en-US/play/user/o%20dialup%20o"
+  },
+  "updated": "2026-12-20T20:33:20-05:00"
 }
