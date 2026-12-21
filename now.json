@@ -1,11 +1,11 @@
 {
   "music": {
-    "title": "DON'T BELIEVE IT (GRiZ Remix)",
-    "artist": "John Summit & Absolutely",
-    "service": "Apple Music",
+    "artist": "NPR News Now",
+    "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1fe36b8416f8cfde01313f1c3a",
+    "service": "Spotify",
     "status": "paused",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/90/e6/0890e695-e134-7c4c-ce44-12104cb61253/17121.jpg/600x600bb.jpg",
-    "url": "https://music.apple.com/us/album/dont-believe-it-griz-remix/6817403737"
+    "title": "5pm ET, December 21 | The latest headlines from NPR",
+    "url": "https://open.spotify.com/episode/3T7Du4ULq4cD6hndwp9rb0"
   },
   "game": {
     "name": "PlateUp!",
@@ -21,5 +21,5 @@
     "artwork": "https://store-images.s-microsoft.com/image/apps.10572.13714795037479433.563e5346-29e4-492a-a767-4bdeeb012f4d.9f55138a-ed59-46cc-89ad-752f07cc4613",
     "url": "https://www.xbox.com/en-US/play/user/o%20dialup%20o"
   },
-  "updated": "2026-12-20T20:33:20-05:00"
+  "updated": "2026-12-21T17:56:38-05:00"
 }
