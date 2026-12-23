@@ -1,11 +1,11 @@
 {
   "music": {
-    "artist": "aiwake",
-    "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020d4175093ecc6307605a7af4",
+    "title": "Jamie (Do you still love me?)",
+    "artist": "Ecchi.mp4",
     "service": "Spotify",
     "status": "paused",
-    "title": "Childish",
-    "url": "https://open.spotify.com/track/0GVOIQYC0yNb7S6BatGiL4"
+    "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02382aaf626f2721f677f8da50",
+    "url": "https://open.spotify.com/track/7zit4oaxGyCjmqQNVJDBzg"
   },
   "game": {
     "name": "PlateUp!",
@@ -17,9 +17,9 @@
   "xbox": {
     "name": "Grand Theft Auto VI",
     "platform": "Xbox",
-    "detail": "110G \u00b7 last played Dec 20",
+    "detail": "110G \u00b7 last played Dec 23",
     "artwork": "https://store-images.s-microsoft.com/image/apps.10572.13714795037479433.563e5346-29e4-492a-a767-4bdeeb012f4d.9f55138a-ed59-46cc-89ad-752f07cc4613",
     "url": "https://www.xbox.com/en-US/play/user/o%20dialup%20o"
   },
-  "updated": "2026-12-22T17:56:24-05:00"
+  "updated": "2026-12-23T17:56:26-05:00"
 }
