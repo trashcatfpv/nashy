@@ -1,11 +1,11 @@
 {
   "music": {
-    "title": "Jamie (Do you still love me?)",
-    "artist": "Ecchi.mp4",
+    "artist": "Covet",
+    "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8db2a2e1fb2474962960d25",
     "service": "Spotify",
     "status": "paused",
-    "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02382aaf626f2721f677f8da50",
-    "url": "https://open.spotify.com/track/7zit4oaxGyCjmqQNVJDBzg"
+    "title": "shibuya (feat. San Holo)",
+    "url": "https://open.spotify.com/track/7BsPyswBtiM1PbPnUnuNzE"
   },
   "game": {
     "name": "PlateUp!",
@@ -21,5 +21,5 @@
     "artwork": "https://store-images.s-microsoft.com/image/apps.10572.13714795037479433.563e5346-29e4-492a-a767-4bdeeb012f4d.9f55138a-ed59-46cc-89ad-752f07cc4613",
     "url": "https://www.xbox.com/en-US/play/user/o%20dialup%20o"
   },
-  "updated": "2026-12-24T06:59:38-05:00"
+  "updated": "2026-12-24T17:56:18-05:00"
 }
