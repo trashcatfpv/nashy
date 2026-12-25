@@ -1,11 +1,11 @@
 {
   "music": {
-    "artist": "Covet",
-    "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8db2a2e1fb2474962960d25",
+    "artist": "NPR News Now",
+    "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fe36b8416f8cfde01313f1c3a",
     "service": "Spotify",
     "status": "paused",
-    "title": "shibuya (feat. San Holo)",
-    "url": "https://open.spotify.com/track/7BsPyswBtiM1PbPnUnuNzE"
+    "title": "6am ET, December 25 | The latest headlines from NPR",
+    "url": "https://open.spotify.com/episode/4QvrZ050JE5Es0bbJOs4oL"
   },
   "game": {
     "name": "PlateUp!",
@@ -17,9 +17,9 @@
   "xbox": {
     "name": "Grand Theft Auto VI",
     "platform": "Xbox",
-    "detail": "110G \u00b7 last played Dec 24",
+    "detail": "110G \u00b7 last played Dec 25",
     "artwork": "https://store-images.s-microsoft.com/image/apps.10572.13714795037479433.563e5346-29e4-492a-a767-4bdeeb012f4d.9f55138a-ed59-46cc-89ad-752f07cc4613",
     "url": "https://www.xbox.com/en-US/play/user/o%20dialup%20o"
   },
-  "updated": "2026-12-24T17:56:18-05:00"
+  "updated": "2026-12-25T06:59:51-05:00"
 }
