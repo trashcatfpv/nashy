@@ -1,11 +1,11 @@
 {
   "music": {
-    "title": "Lo Quiero Ya !",
-    "artist": "CA7RIEL & Paco Amoroso",
+    "artist": "M\u00d8",
+    "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025f3458a1ec39c8dd2516b094",
     "service": "Spotify",
-    "status": "paused",
-    "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023823175f775778367d5665d3",
-    "url": "https://open.spotify.com/track/2UpI3u7oR5cHrHPAaH46hf"
+    "status": "playing",
+    "title": "Nights With You - Cheat Codes Remix",
+    "url": "https://open.spotify.com/track/2lE6CIzmQvcF7Mo3z4k9cr"
   },
   "game": {
     "name": "PlateUp!",
@@ -21,5 +21,5 @@
     "artwork": "https://store-images.s-microsoft.com/image/apps.10572.13714795037479433.563e5346-29e4-492a-a767-4bdeeb012f4d.9f55138a-ed59-46cc-89ad-752f07cc4613",
     "url": "https://www.xbox.com/en-US/play/user/o%20dialup%20o"
   },
-  "updated": "2026-12-28T06:59:59-05:00"
+  "updated": "2026-12-28T17:56:17-05:00"
 }
