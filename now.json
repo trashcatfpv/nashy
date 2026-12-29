@@ -1,10 +1,10 @@
 {
   "music": {
+    "title": "Nights With You - Cheat Codes Remix",
     "artist": "M\u00d8",
-    "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025f3458a1ec39c8dd2516b094",
     "service": "Spotify",
     "status": "playing",
-    "title": "Nights With You - Cheat Codes Remix",
+    "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025f3458a1ec39c8dd2516b094",
     "url": "https://open.spotify.com/track/2lE6CIzmQvcF7Mo3z4k9cr"
   },
   "game": {
@@ -17,9 +17,9 @@
   "xbox": {
     "name": "Grand Theft Auto VI",
     "platform": "Xbox",
-    "detail": "110G \u00b7 last played Dec 28",
+    "detail": "110G \u00b7 last played Dec 29",
     "artwork": "https://store-images.s-microsoft.com/image/apps.10572.13714795037479433.563e5346-29e4-492a-a767-4bdeeb012f4d.9f55138a-ed59-46cc-89ad-752f07cc4613",
     "url": "https://www.xbox.com/en-US/play/user/o%20dialup%20o"
   },
-  "updated": "2026-12-28T17:56:17-05:00"
+  "updated": "2026-12-29T06:59:54-05:00"
 }
