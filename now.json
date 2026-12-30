@@ -1,11 +1,11 @@
 {
   "music": {
-    "title": "I bought my chat their amazon wish lists for socialistmas",
     "artist": "NPR News Now",
+    "artwork": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f55cc1eb6001985fe2b6485cf",
     "service": "Spotify",
     "status": "paused",
-    "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015be41af15841d02ff94410fd9da",
-    "url": "https://open.spotify.com/episode/2TwW69TZbNTitJbstMpETv"
+    "title": "Performative Grocery Shopping, Explained & 2027's Biggest Food Trends",
+    "url": "https://open.spotify.com/episode/3tECxmpDqNX3TeEVPimthE"
   },
   "game": {
     "name": "PlateUp!",
@@ -21,5 +21,5 @@
     "artwork": "https://store-images.s-microsoft.com/image/apps.10572.13714795037479433.563e5346-29e4-492a-a767-4bdeeb012f4d.9f55138a-ed59-46cc-89ad-752f07cc4613",
     "url": "https://www.xbox.com/en-US/play/user/o%20dialup%20o"
   },
-  "updated": "2026-12-30T06:59:33-05:00"
+  "updated": "2026-12-30T17:56:12-05:00"
 }
